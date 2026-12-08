@@ -1,0 +1,20 @@
+{
+  "name": "tomato_clock_cli",
+  "package": "tomato-clock-cli",
+  "version": "1.0.0",
+  "title": "مكتبة tomato_clock_cli للغة APL",
+  "description": "مكتبة cli للغة APL. كلمات عربية للغة APL تلف حزمة cli.",
+  "entry": "tomato_clock_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tomato-clock-cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tomato_clock_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tomato_clock_cli"
+}
